@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# Uploaded images
+uploads/*
+!uploads/.gitkeep
+
+# Previous assignment screenshots
+backend/Screenshots/
+
+# Build output
+dist/
+build/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary testing files
+/invalid.txt
+/screenshots/
+
+# Old Assignment 1 documentation
+/backend/101487855_comp3132.postman_collection.json
+/backend/README.md
